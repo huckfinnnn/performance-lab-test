@@ -1,7 +1,6 @@
 import sys
 from decimal import Decimal, getcontext
 
-# Устанавливаем высокую точность для работы с числами до 10^38
 getcontext().prec = 50
 
 
