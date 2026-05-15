@@ -3,11 +3,7 @@ import json
 
 
 def fill_values(node, values_map):
-    """
-    Рекурсивно обходит структуру tests.json и заполняет поля "value"
-    из словаря values_map по ключу "id".
-    Вложенность может идти через любое поле, содержащее список или словарь.
-    """
+ 
     if isinstance(node, dict):
         # Если у узла есть id — ищем значение в values_map
         if "id" in node and node["id"] in values_map:
